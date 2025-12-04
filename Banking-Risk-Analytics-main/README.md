@@ -120,10 +120,8 @@ These insights allow banks to **score customers based on risk** and **prioritize
 ---
 
  👤 Author
-Kamal kumar 
+Mohit Jingar
 📊 Data Analyst | Power BI Developer  
-📧 kmalraj3535@gmail.com  
-🔗 [LinkedIn Profile](http://linkedin.com/in/kamal-kumar-009a0a256)
 
 ---
 
